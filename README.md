@@ -30,12 +30,6 @@ The goal of this project was to design and implement a **virtualized server infr
 - Shared Storage: iSCSI SAN
 - ISO Repository: SMB-based ISO library
 
-## 🖥️ Lab Network Diagram
-
-The following diagram shows the **virtualized lab environment** used for this project:
-
-![Lab Network Diagram](screenshots/lab_network_diagram.png)
-
 **Base Requirements:**
 - 64-bit x86 server-class system
 - 2+ GHz multi-core CPU
