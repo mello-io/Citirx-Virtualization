@@ -60,20 +60,6 @@ The following diagram shows the **virtualized lab environment** used for this pr
 
 ---
 
-## 📸 Screenshots
-> 📂 A `/screenshots` folder contains visual documentation from the project.
-
-Example:
-- XenServer Installation Console
-- XenCenter Host Management Dashboard
-- Server Pool Configuration
-- iSCSI Storage Setup
-- VLAN & Network Configuration
-- XenMotion Migration Wizard
-- HA Status Screen
-
----
-
 ## 🔄 Process Flow
 1. **Prepare Environment**: Create lab in VMware Workstation with required VMs.
 2. **Install XenServer** on hosts from ISO.
